@@ -1,5 +1,5 @@
 # Plant-Support
-A simple plant support for the indoor plant that is falling
+A simple plant support for the indoor plant that is falling. The final version is the one with the highest number next to the V
 
 ## Project Overview
 
