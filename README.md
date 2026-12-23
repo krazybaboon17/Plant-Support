@@ -7,9 +7,9 @@ The design is a ring that supports the actual plant's trunk that is connected to
 
 ## Measurements
 
-Circumference at the top --> 717.55 mm
+Circumference at the top of pot --> 717.55 mm
 
-Circumference at the bottom --> 415.925 mm
+Circumference at the bottom of pot --> 415.925 mm
 
 Height of Pot --> ~200 mm
 
