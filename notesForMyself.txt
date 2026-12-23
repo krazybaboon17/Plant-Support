@@ -2,3 +2,10 @@ Make a circular ring about 2/3 of the way to the top of the plant
 Add angled spokes towards the ground
 Even if spokes go into the ground, the pot gets narrower as you go down, so account for that
 Make it go about 4 inches into the soil
+
+NEW:
+
+Make a circular ring with spokes into the ground
+Put this at the base
+Make another circular ring at the top where i want the support to be 
+Connect the bottom and top using 3 spokes.
